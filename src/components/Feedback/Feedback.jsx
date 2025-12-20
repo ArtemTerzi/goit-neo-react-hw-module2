@@ -1,14 +1,22 @@
-import React from 'react';
-
 const Feedback = ({ good, neutral, bad, totalFeedback, positiveFeedback }) => {
   return (
-    <div>
-      <p>Good: {good}</p>
-      <p>Neutral: {neutral}</p>
-      <p>Bad: {bad}</p>
-      <p>Total: {totalFeedback} </p>
-      <p>Positive: {positiveFeedback}%</p>
-    </div>
+    <ul>
+      <li>
+        <p>Good: {good}</p>
+      </li>
+      <li>
+        <p>Neutral: {neutral}</p>
+      </li>
+      <li>
+        <p>Bad: {bad}</p>
+      </li>
+      <li>
+        <p>Total: {totalFeedback}</p>{' '}
+      </li>
+      <li>
+        <p>Positive: {positiveFeedback}%</p>
+      </li>
+    </ul>
   );
 };
 

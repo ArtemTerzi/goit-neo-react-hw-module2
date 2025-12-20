@@ -1,8 +1,8 @@
-import React from 'react';
+import styles from './Options.module.css';
 
 const Options = ({ updateFeedback, resetFeedback, total }) => {
   return (
-    <div>
+    <div className={styles.options}>
       <button type="button" onClick={() => updateFeedback('good')}>
         Good
       </button>
